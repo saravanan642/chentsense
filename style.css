@@ -1,0 +1,30 @@
+.nav{
+    background-color:cornflowerblue;
+    display:flex;
+    font-size:large;
+    color: white;
+    justify-content: center;
+    gap: 50px;
+    padding: 20px;
+
+}
+.button{
+    border-radius: 30px;
+    background-color: gainsboro;
+    padding: 5px;
+    width: 80px;
+}
+.nav2{
+    display: flex;
+    gap:30px;
+    justify-content:space-evenly;
+    margin-top: 20px;
+}
+.button2{
+    width: 100px;
+    height: 30px;
+    margin-top: 5px;
+    border-radius: 30px;
+    background-color: darkblue;
+    color: white;
+}
